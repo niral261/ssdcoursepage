@@ -1,0 +1,186 @@
+body {
+    position: relative;
+    background-color: #0d1117 !important;
+    background-image:
+        radial-gradient(circle at 12% 8%, rgba(227, 38, 54, 0.18), transparent 24%),
+        radial-gradient(circle at 88% 92%, rgba(25, 95, 180, 0.2), transparent 28%);
+    background-attachment: fixed;
+    color: #c9d1d9 !important;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif !important;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    opacity: 0.16;
+    background-image:
+        repeating-radial-gradient(circle at 50% -12%, transparent 0 58px, #58a6ff 59px 60px, transparent 61px 96px),
+        repeating-conic-gradient(from -8deg at 50% -12%, transparent 0 9deg, #e32636 10deg 10.5deg, transparent 11deg 20deg);
+
+    mask-image: linear-gradient(to bottom, black, transparent 72%);
+}
+
+body > * {
+    position: relative;
+    z-index: 1;
+}
+
+font, p, td, h1, h3, b, div {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif !important;
+    color: #c9d1d9 !important;
+}
+
+h1, h3 {
+    text-align: left !important;
+}
+
+h1#home {
+    color: #f0f6fc !important;
+    border-bottom: 2px solid #e32636;
+    padding-bottom: 15px;
+    margin-bottom: 5px;
+    text-shadow: 2px 2px 0 rgba(25, 95, 180, 0.7);
+}
+
+a {
+    color: #58a6ff !important;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+body > table {
+    max-width: 900px;
+    margin: 0 auto !important;
+    background-color: #0d1117;
+}
+
+body > table:first-of-type > tbody > tr:nth-child(2) > td {
+    color: transparent !important;
+    font-size: 1px !important;
+    padding: 15px 0 25px 0 !important;
+    border-bottom: 1px solid #30363d;
+}
+
+body > table:first-of-type > tbody > tr:nth-child(2) > td a {
+    background-color: #21262d;
+    border: 1px solid rgba(240, 246, 252, 0.1);
+    color: #c9d1d9 !important;
+    padding: 6px 16px;
+    font-size: 14px !important;
+    border-radius: 6px;
+    display: inline-block;
+    margin-right: 8px;
+    margin-bottom: 8px;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+body > table:first-of-type > tbody > tr:nth-child(2) > td a:hover {
+    background-color: #30363d;
+    border-color: #8b949e;
+    text-decoration: none;
+}
+
+table[border="1"], .tg {
+    border-collapse: collapse !important;
+    width: 100% !important;
+    border: 1px solid #30363d !important;
+    margin-top: 15px !important;
+    border-radius: 6px;
+}
+
+table[border="1"] th, .tg th {
+    background: linear-gradient(105deg, #1b1f27, #182b46) !important;
+    border: 1px solid #30363d !important;
+    padding: 12px !important;
+    color: #c9d1d9 !important;
+    font-weight: 600;
+    box-shadow: inset 0 -2px 0 #e32636;
+}
+
+table[border="1"] td, .tg td {
+    border: 1px solid #30363d !important;
+    padding: 12px !important;
+    background-color: #0d1117 !important;
+}
+
+table[border="1"] tr:nth-child(even) td {
+    background-color: #161b22 !important;
+}
+
+/* Keep every lab entry consistent; its data rows use a separate tbody. */
+table:has(#lab) tbody:nth-of-type(2) tr td {
+    background-color: #0d1117 !important;
+}
+
+b[id] {
+    font-size: 24px !important;
+    display: block;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #e32636;
+    padding-bottom: 8px;
+    color: #c9d1d9 !important;
+    font-weight: 600;
+    text-shadow: 1px 1px 0 rgba(25, 95, 180, 0.55);
+}
+
+a[href="#home"] {
+    background-color: #238636 !important;
+    color: #ffffff !important;
+    padding: 4px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+    float: right;
+    border: 1px solid rgba(240, 246, 252, 0.1);
+    font-weight: 500;
+}
+
+a[href="#home"]:hover {
+    background-color: #2ea043 !important;
+    text-decoration: none;
+}
+
+a:not([href="#home"]):hover {
+    color: #ff7b72 !important;
+    text-shadow: 0 0 10px rgba(227, 38, 54, 0.45);
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #21262d;
+    margin: 25px 0;
+}
+
+#txt, #lastUpdated, font[size="2"], div[align="center"] {
+    color: #8b949e !important;
+    font-size: 13px !important;
+}
+
+p:has(a[href="#home"]), 
+font:has(a[href="#home"]) {
+    font-size: 0 !important;
+    color: transparent !important;
+}
+
+p:has(a[href="#home"]) > b {
+    font-size: 24px !important;
+    color: #c9d1d9 !important;
+}
+
+font:has(a[href="#home"]) > div {
+    font-size: 13px !important;
+    color: #8b949e !important;
+}
+
+a[href="#home"] {
+    font-size: 12px !important; 
+}
